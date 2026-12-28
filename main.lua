@@ -38,8 +38,6 @@ function Eraser:init()
     table.insert(self.ui, self)                -- Add to widget children for event propagation
     table.insert(self.ui.active_widgets, self) -- Always receive events even when hidden
 
-    self.ui.menu:registerToMainMenu(self)
-
     -- Track eraser button state
     self.eraser_active = false
 
